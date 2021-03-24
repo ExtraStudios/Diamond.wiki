@@ -1,0 +1,1 @@
+Diamond is good at AI, and soon i will make a statement that can create game engines whit it, but here are the bad things it is only in alpha 1 so not a lot of code to use
